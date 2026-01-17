@@ -1,0 +1,8 @@
+{
+  "name": "Galaxy Profit",
+  "description": "A futuristic fintech-style platform where users earn real money by watching ads, completing tasks, and building a galaxy of referrals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
